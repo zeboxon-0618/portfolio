@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeboxon — Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-text">Zebo<span>xon</span></span>
+        </div>
+        <nav class="nav-links">
+            <a href="#home" data-i18n="nav_home">Bosh sahifa</a>
+            <a href="#about" data-i18n="nav_about">Men haqimda</a>
+            <a href="#skills" data-i18n="nav_skills">Ko'nikmalar</a>
+            <a href="#portfolio" data-i18n="nav_projects">Loyihalar</a>
+            <a href="#contact" data-i18n="nav_contact">Aloqa</a>
+        </nav>
+        <div class="nav-actions">
+            <div class="lang-switcher">
+                <button class="lang-btn" id="langBtn"><i class="fa-solid fa-globe"></i> <span id="currentLang">UZ</span></button>
+                <div class="lang-dropdown">
+                    <button onclick="changeLanguage('uz')">O'zbekcha</button>
+                    <button onclick="changeLanguage('en')">English</button>
+                    <button onclick="changeLanguage('ru')">Русский</button>
+                </div>
+            </div>
+            <button class="theme-toggle" id="themeToggle" title="Mavzuni o'zgartirish">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge" data-i18n="hero_badge">Xush kelibsiz! 👋</div>
+                <h1 data-i18n="hero_title">Salom, men <span class="highlight">Zeboxon</span>man</h1>
+                <p class="hero-sub" data-i18n="hero_desc">Dasturlash, ijodkorlik va zamonaviy raqamli loyihalar yaratishga qiziquvchi mutassis.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn primary-btn" data-i18n="btn_contact">Bog'lanish</a>
+                    <a href="#portfolio" class="btn secondary-btn" data-i18n="btn_projects">Loyihalarni ko'rish</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="image-bg-blob"></div>
+                <div class="image-card">
+                    <img src="images/zebo.jpg" alt="Zeboxon" class="hero-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about_title">Men haqimda</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon"><i class="fa-solid fa-user-astronaut"></i></div>
+                    <h3 data-i18n="about_card1_title">Maqsad sari intilish</h3>
+                    <p data-i18n="about_card1_desc">Zamonaviy texnologiyalar va sun'iy intellekt vositalaridan foydalanib, mukammal raqamli yechimlar yaratishni yaxshi ko'raman.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                    <h3 data-i18n="about_card2_title">Kreativ Yondashuv</h3>
+                    <p data-i18n="about_card2_desc">Har bir loyihada o'zgacha dizayn va foydalanuvchi uchun qulay interfeys yaratishga harakat qilaman.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon"><i class="fa-solid fa-rocket"></i></div>
+                    <h3 data-i18n="about_card3_title">Doimiy O'sish</h3>
+                    <p data-i18n="about_card3_desc">Yangi bilim va texnologiyalarni o'zlashtirish doimiy kundalik odatimdir.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="skills_title">Mening Ko'nikmalarim</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>HTML / CSS3 / JavaScript</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>UI/UX & Web Design</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Python & AI Tools</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section portfolio-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="projects_title">Mening Loyihalarim</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <div class="portfolio-content">
+                        <span class="p-tag">Web App</span>
+                        <h3 data-i18n="p1_title">Kreativ Portfolio Sayti</h3>
+                        <p data-i18n="p1_desc">Zamonaviy va ko'p tilli shaxsiy portfolio sayti.</p>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-content">
+                        <span class="p-tag">Design</span>
+                        <h3 data-i18n="p2_title">Lending Sahifa</h3>
+                        <p data-i18n="p2_desc">Foydalanuvchilar uchun qulay va jozibador interfeys.</p>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-content">
+                        <span class="p-tag">AI Project</span>
+                        <h3 data-i18n="p3_title">Aqlli Tizimlar Yechimi</h3>
+                        <p data-i18n="p3_desc">Sun'iy intellekt texnologiyalariga asoslangan loyihalar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="contact_title">Bog'lanish</h2>
+            <p class="section-sub" data-i18n="contact_sub">Savollaringiz yoki takliflaringiz bo'lsa, xabar qoldiring!</p>
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Xabaringiz yuborildi!');">
+                <div class="form-group">
+                    <input type="text" id="nameInput" placeholder="Ismingiz" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="emailInput" placeholder="Email manzilingiz" required>
+                </div>
+                <div class="form-group">
+                    <textarea rows="5" id="msgInput" placeholder="Xabaringiz..." required></textarea>
+                </div>
+                <button type="submit" class="btn primary-btn w-100" data-i18n="btn_send">Xabarni yuborish</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Zeboxon. <span data-i18n="footer_text">Barcha huquqlar himoyalangan.</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
